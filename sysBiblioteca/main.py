@@ -35,7 +35,7 @@ while True:
         titulo = input("Digite o título do livro: ")
         autor = input("Digite o autor do livro: ")
         status = input("Digite o status do livro (1 para disponível, 0 para indisponível): ")
-        novoLivro = Livro(titulo, autor, status)
+        novoLivro = Livro(titulo, autor, int(status))
         gerenciador.adicionarLivro(novoLivro)
         print(f"Livro '{titulo}' adicionado com sucesso!")
     elif opcao == "2":
