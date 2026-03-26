@@ -3,7 +3,7 @@ class Livro:
     def __init__(self, titulo, autor, status):
         self.titulo = titulo
         self.autor = autor
-        self.status = bool(status)
+        self.status = status
 
     def exibirInformacoes(self):
         print(f"Título: {self.titulo}")

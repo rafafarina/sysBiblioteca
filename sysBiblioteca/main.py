@@ -15,8 +15,8 @@ usuario2 = Usuario("Maria", [])
 gerenciador = Gerenciador()
 
 # Adicionando livros e usuários ao gerenciador
-gerenciador.adicionarProduto(livro1)
-gerenciador.adicionarProduto(livro2)
+gerenciador.adicionarLivro(livro1)
+gerenciador.adicionarLivro(livro2)
 gerenciador.adicionarUsuario(usuario1)
 gerenciador.adicionarUsuario(usuario2)
 
@@ -36,7 +36,7 @@ while True:
         autor = input("Digite o autor do livro: ")
         status = input("Digite o status do livro (1 para disponível, 0 para indisponível): ")
         novoLivro = Livro(titulo, autor, status)
-        gerenciador.adicionarProduto(novoLivro)
+        gerenciador.adicionarLivro(novoLivro)
         print(f"Livro '{titulo}' adicionado com sucesso!")
     elif opcao == "2":
         nome = input("Digite o nome do usuário: ")
@@ -53,7 +53,7 @@ while True:
             print("\n 5. Voltar ao menu principal")
             opcaoInfo = input("\n Digite o número da opção desejada: ")
             if opcaoInfo == "1":
-                livrosDisponiveis = [Livro for Livro in gerenciador.listarProdutos() if Livro.status == 1]
+                livrosDisponiveis = [Livro for Livro in gerenciador.listarLivros() if Livro.status == 1]
                 if livrosDisponiveis:
                     print("\n Livros disponíveis:")
                     for Livro in livrosDisponiveis:
@@ -69,7 +69,7 @@ while True:
                 else:
                     print("\n Não há usuários cadastrados no momento.")
             elif opcaoInfo == "3":
-                livros = gerenciador.listarProdutos()
+                livros = gerenciador.listarLivros()
                 if livros:
                     print("\n Informações dos livros:")
                     for livros in livros:
@@ -92,7 +92,7 @@ while True:
             if usuario.nome == nomeUsuario:
                 usuarioEncontrado = usuario
                 break
-        for livro in gerenciador.listarProdutos():
+        for livro in gerenciador.listarLivros():
             if livro.titulo == tituloLivro:
                 livroEncontrado = livro
                 break
@@ -113,7 +113,7 @@ while True:
             if usuario.nome == nomeUsuario:
                 usuarioEncontrado = usuario
                 break
-        for livro in gerenciador.listarProdutos():
+        for livro in gerenciador.listarLivros():
             if livro.titulo == tituloLivro:
                 livroEncontrado = livro
                 break
