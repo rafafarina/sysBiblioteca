@@ -1,7 +1,7 @@
 #importando as classes dos arquivos
-from Usuarios import Usuario
-from Livros import Livro
-from Gerenciadores import Gerenciador
+from usuario import Usuario
+from livro import Livro
+from gerenciador import Gerenciador
 
 # Criando instâncias de livros
 livro1 = Livro("O Senhor dos Anéis", "J.R.R. Tolkien", 1)

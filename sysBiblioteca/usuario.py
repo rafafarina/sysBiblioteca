@@ -1,4 +1,4 @@
-from Livros import Livro
+from livro import Livro
 class Usuario:
     #getters e setters
     def __init__(self, nome, listLivros):
